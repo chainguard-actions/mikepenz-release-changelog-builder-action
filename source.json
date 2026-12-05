@@ -1,6 +1,16 @@
 {
   "owner": "mikepenz",
   "repo": "release-changelog-builder-action",
-  "version": "",
-  "url": "https://github.com/mikepenz/release-changelog-builder-action"
+  "version": "v6.6.0",
+  "commit_sha": "fd5e5bd95bc816fdb5da704f80acfdb18895aca6",
+  "url": "https://github.com/mikepenz/release-changelog-builder-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/mikepenz/release-changelog-builder-action/v6.6.0/sha256-9f9f9ccfad262f181ce3308fe2fb0781debf5fdd6a8ece21f38a06417dc1e98b.tar.gz",
+    "sha256": "9f9f9ccfad262f181ce3308fe2fb0781debf5fdd6a8ece21f38a06417dc1e98b",
+    "size_bytes": 1171127
+  }
 }
